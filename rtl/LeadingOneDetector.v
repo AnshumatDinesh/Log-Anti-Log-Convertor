@@ -1,5 +1,6 @@
 module LeadingOneDetector (
     output wire [3:0] position,
+    output wire isAllZero,
     input wire [9:0] mantissa
 );
     wire [4:0] isAllZero2bit;// 2 bit is zero signal
@@ -16,7 +17,6 @@ module LeadingOneDetector (
     wire isAllZero8bit;
     assign isAllZero8bit=(isAllZero4bit[1] & isAllZero4bit[0]);//b9 b8 b7 b6 b5 b4 b3 b2
 
-    wire isAllZero;
     assign isAllZero= (isAllZero8bit  &  isAllZero2bit[0]);
 
     wire[4:0] LZD2bit;// 2 bit LZD

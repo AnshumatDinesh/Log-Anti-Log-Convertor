@@ -1,5 +1,5 @@
 $date
-	Sun Oct 12 12:49:32 2025
+	Sun Oct 12 20:27:41 2025
 $end
 $version
 	Icarus Verilog
@@ -8,10 +8,11 @@ $timescale
 	1s
 $end
 $scope module LOD_tb $end
-$var wire 4 ! LZD [3:0] $end
-$var reg 10 " mantissa [9:0] $end
+$var wire 1 ! isAllZero $end
+$var wire 4 " LZD [3:0] $end
+$var reg 10 # mantissa [9:0] $end
 $scope module LOD1 $end
-$var wire 1 # isAllZero $end
+$var wire 1 ! isAllZero $end
 $var wire 1 $ isAllZero8bit $end
 $var wire 10 % mantissa [9:0] $end
 $var wire 4 & position [3:0] $end
@@ -38,45 +39,77 @@ bx '
 bx &
 bx %
 x$
-x#
+bx #
 bx "
-bx !
+x!
 $end
 #10
-0#
-b11 !
+b11 "
 b11 &
 0$
 b11 *
+0!
 b100 +
 b0 '
 b11 )
 b10010 (
 b11010 ,
-b1100010 "
+b1100010 #
 b1100010 %
 #20
-b10 !
+b10 "
 b10 &
 b10 *
 b10 )
 b10010 ,
-b11100010 "
+b11100010 #
 b11100010 %
 #30
-b1 !
+b1 "
 b1 &
 b1 *
 b1 )
 b10 (
 b11010 ,
-b101100010 "
+b101100010 #
 b101100010 %
 #40
-b0 !
+b0 "
 b0 &
 b0 *
 b0 )
 b1010 ,
-b1001100010 "
+b1001100010 #
 b1001100010 %
+#50
+b100 "
+b100 &
+b10 '
+b100 *
+b11 )
+b11010 (
+b11010 ,
+b100010 #
+b100010 %
+#60
+1$
+b1000 "
+b1000 &
+b11 '
+b111 *
+b111 +
+b11110 (
+b11110 ,
+b10 #
+b10 %
+#70
+b1001 "
+b1001 &
+b11111 ,
+b1 #
+b1 %
+#80
+1!
+b11111 (
+b0 #
+b0 %
