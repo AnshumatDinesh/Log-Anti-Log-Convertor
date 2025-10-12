@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="91.495163mm"
+   height="81.171204mm"
+   viewBox="0 0 91.495163 81.171203"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="Patent1-A.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-39.950649"
+       originy="-49.678986"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+    <inkscape:page
+       x="0"
+       y="4.2021331e-24"
+       width="91.495163"
+       height="81.171196"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-39.950651,-49.678985)">
+    <g
+       id="use1"
+       transform="translate(-128.25836,38.758592)">
+      <title
+         id="title3">adder</title>
+      <path
+         d="m 208.14724,16.085002 -39.93821,-0.0057 m 49.73813,0.0057 h 5.10004"
+         fill="none"
+         id="path3"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cccc" />
+      <path
+         d="m 217.94716,16.085002 c 0,-2.706202 -2.19376,-4.899958 -4.89996,-4.899958 -2.7062,0 -4.89996,2.193756 -4.89996,4.899958 0,2.706202 2.19376,4.899958 4.89996,4.899958 2.7062,0 4.89996,-2.193756 4.89996,-4.899958 z"
+         fill="none"
+         id="path4"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10"
+         sodipodi:nodetypes="sssss" />
+      <path
+         d="m 210.96831,14.006108 4.15778,4.157788 m -4.15778,0 4.15778,-4.157788"
+         fill="none"
+         id="path5"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <title
+         id="title5">adder</title>
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 173.14175,61.220593 h 5.15422"
+         id="path25" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="M 173.1998,61.350958 173.1882,16.133936"
+         id="path26"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 213.23922,21.119923 0.0217,34.893588"
+         id="path27"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <g
+       id="use1-6"
+       transform="translate(-93.720006,53.647661)">
+      <title
+         id="title3-0">adder</title>
+      <path
+         d="m 193.46287,16.299976 h -5.10004 m 14.89996,0 h 5.10004"
+         fill="none"
+         id="path3-6"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <path
+         d="m 203.26279,16.299976 c 0,-2.706202 -2.19376,-4.899958 -4.89996,-4.899958 -2.7062,0 -4.89996,2.193756 -4.89996,4.899958 0,2.706202 2.19376,4.899958 4.89996,4.899958 2.7062,0 4.89996,-2.193756 4.89996,-4.899958 z"
+         fill="none"
+         id="path4-6"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <path
+         d="m 201.30283,16.299976 h -5.88 m 2.94,-2.94 v 5.88"
+         fill="none"
+         id="path5-1"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <title
+         id="title5-8">adder</title>
+    </g>
+    <g
+       id="g25">
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect1"
+         width="15.238583"
+         height="4.481936"
+         x="54.93573"
+         y="95.273148" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2"
+         width="14.982471"
+         height="4.8661041"
+         x="74.912361"
+         y="94.888985" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-4"
+         width="14.982471"
+         height="4.8661041"
+         x="89.632339"
+         y="94.912636" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect1-7"
+         width="15.238583"
+         height="4.481936"
+         x="54.955635"
+         y="100.01125" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-1"
+         width="14.982471"
+         height="4.8661041"
+         x="74.932259"
+         y="99.62709" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-4-1"
+         width="14.982471"
+         height="4.8661041"
+         x="89.652237"
+         y="99.650742" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect1-6"
+         width="15.238583"
+         height="4.481936"
+         x="55.124271"
+         y="115.63445" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-14"
+         width="14.982471"
+         height="4.8661041"
+         x="75.100906"
+         y="115.25029" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-4-2"
+         width="14.982471"
+         height="4.8661041"
+         x="89.820892"
+         y="115.27393" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect1-7-3"
+         width="15.238583"
+         height="4.481936"
+         x="55.144176"
+         y="120.37255" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-1-2"
+         width="14.982471"
+         height="4.8661041"
+         x="75.120811"
+         y="119.98839" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2-4-1-2"
+         width="14.982471"
+         height="4.8661041"
+         x="89.840782"
+         y="120.01204" />
+      <g
+         id="use1-5"
+         transform="translate(37.654379,102.37627)">
+        <title
+           id="title6">node net</title>
+        <path
+           d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path6"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <title
+           id="title7">node net</title>
+      </g>
+      <g
+         id="use1-7"
+         transform="translate(37.689377,106.00748)">
+        <title
+           id="title8">node net</title>
+        <path
+           d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path8"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <title
+           id="title9">node net</title>
+      </g>
+      <g
+         id="use1-9"
+         transform="translate(37.676372,109.98813)">
+        <title
+           id="title10">node net</title>
+        <path
+           d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path10"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <title
+           id="title11">node net</title>
+      </g>
+      <g
+         id="use1-5-0"
+         transform="translate(10.221036,102.40808)">
+        <title
+           id="title12">node net</title>
+        <path
+           d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path12"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <title
+           id="title13">node net</title>
+      </g>
+      <g
+         id="use1-7-2"
+         transform="translate(10.256034,106.03929)">
+        <title
+           id="title14">node net</title>
+        <path
+           d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path14"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <title
+           id="title15">node net</title>
+      </g>
+      <g
+         id="use1-9-8"
+         transform="translate(10.243029,110.01994)">
+        <title
+           id="title16">node net</title>
+        <path
+           d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path16"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <title
+           id="title17">node net</title>
+      </g>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect3"
+         width="60.057941"
+         height="45.587692"
+         x="49.941574"
+         y="85.028725" />
+      <g
+         id="use1-4"
+         transform="translate(-133.9048,192.12698)">
+        <title
+           id="title18">label1</title>
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text18"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan18">Memory</tspan></text>
+        <title
+           id="title19">label1</title>
+      </g>
+      <g
+         id="use1-4-0"
+         transform="translate(-157.38552,155.69341)">
+        <title
+           id="title20">label1</title>
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text20"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan20">X</tspan></text>
+        <title
+           id="title21">label1</title>
+      </g>
+      <g
+         id="use1-4-0-6"
+         transform="translate(-138.30473,155.59015)">
+        <title
+           id="title22">label1</title>
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text22"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan22">m</tspan></text>
+        <title
+           id="title23">label1</title>
+      </g>
+      <g
+         id="use1-4-0-6-5"
+         transform="translate(-126.30081,115.7069)">
+        <title
+           id="title22-9">label1</title>
+        <text
+           x="221.78209"
+           y="-61.719364"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text22-8"><tspan
+             x="221.78209"
+             y="-61.719364"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan22-4">mx</tspan></text>
+        <title
+           id="title23-0">label1</title>
+      </g>
+      <g
+         id="use1-4-0-6-9"
+         transform="translate(-123.81113,155.3527)">
+        <title
+           id="title24">label1</title>
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text24"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan24">c</tspan></text>
+        <title
+           id="title25">label1</title>
+      </g>
+      <g
+         id="use1-4-0-3"
+         transform="translate(-178.72637,115.70056)">
+        <title
+           id="title20-7">label1</title>
+        <text
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text20-8"><tspan
+             x="220.84665"
+             y="-61.999996"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan20-8">x</tspan></text>
+        <title
+           id="title21-2">label1</title>
+      </g>
+      <g
+         id="use1-4-0-6-9-6"
+         transform="translate(-103.09899,127.34502)">
+        <title
+           id="title24-1">label1</title>
+        <text
+           x="234.48074"
+           y="-58.796104"
+           style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+           xml:space="preserve"
+           id="text24-5"><tspan
+             x="234.48074"
+             y="-58.796104"
+             style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+             id="tspan24-4">log(x)=mx+c</tspan></text>
+        <title
+           id="title25-2">label1</title>
+      </g>
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264999"
+       d="M 94.760409,54.723434 V 70.064706"
+       id="path28" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264999"
+       d="M 103.97453,94.853955 V 74.882239"
+       id="path29" />
+  </g>
+</svg>

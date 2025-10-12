@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="72.572433mm"
+   height="52.826046mm"
+   viewBox="0 0 72.572433 52.826046"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-55.858829"
+       originy="-99.70536"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="72.572433"
+       height="52.826046"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <symbol
+       id="circuitikz_1mm_grid.svg:block1"
+       style="stroke:#000000;stroke-miterlimit:10">
+      <g
+         transform="matrix(0.3514598,0,0,-0.3514598,168.36283,16.299976)"
+         stroke-width="0.753"
+         id="block1_transform">
+        <title
+           id="title105">mixer</title>
+        <g
+           id="g149">
+          <path
+             d="M -13.94173,0 H -28.452757 M 13.94173,0 h 14.511027"
+             fill="none"
+             id="path409" />
+          <path
+             d="M 13.94173,0 C 13.94173,7.69989 7.69989,13.94173 0,13.94173 -7.69989,13.94173 -13.94173,7.69989 -13.94173,0 c 0,-7.69989 6.24184,-13.94173 13.94173,-13.94173 7.69989,0 13.94173,6.24184 13.94173,13.94173 z"
+             fill="none"
+             id="path410"
+             style="stroke-width:1.50601" />
+          <path
+             d="M -9.85829,9.85829 9.85829,-9.85829 m 0,19.71658 -19.71658,-19.71658"
+             fill="none"
+             id="path411"
+             style="stroke-width:0.753" />
+        </g>
+        <g
+           transform="translate(0,13.94173)"
+           id="g416">
+          <g
+             transform="matrix(1.00375,0,0,-1.00375,19.499038,-47.575272)"
+             stroke="none"
+             id="g415">
+            <g
+               id="g414" />
+          </g>
+        </g>
+      </g>
+      <title
+         id="title187">mixer</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:block2">
+      <title
+         id="title106">adder</title>
+      <path
+         d="m 193.46287,16.299976 h -5.10004 m 14.89996,0 h 5.10004"
+         fill="none"
+         id="path99"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <path
+         d="m 203.26279,16.299976 c 0,-2.706202 -2.19376,-4.899958 -4.89996,-4.899958 -2.7062,0 -4.89996,2.193756 -4.89996,4.899958 0,2.706202 2.19376,4.899958 4.89996,4.899958 2.7062,0 4.89996,-2.193756 4.89996,-4.899958 z"
+         fill="none"
+         id="path100"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <path
+         d="m 201.30283,16.299976 h -5.88 m 2.94,-2.94 v 5.88"
+         fill="none"
+         id="path101"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <title
+         id="title188">adder</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:node1">
+      <title
+         id="title60">node port</title>
+      <path
+         d="M 38.362832,3.299976 H 40.3628"
+         fill="none"
+         id="path783"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path784"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g786"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title143">node port</title>
+    </symbol>
+    <symbol
+       id="circuitikz_1mm_grid.svg:node2">
+      <title
+         id="title61">node net</title>
+      <path
+         d="m 52.922714,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path778"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <title
+         id="title144">node net</title>
+    </symbol>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-55.858831,-99.705363)">
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:block1"
+       id="use1"
+       transform="translate(-93.382748,123.65922)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:block1"
+       id="use1-6"
+       transform="translate(-93.295242,98.686972)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:block2"
+       id="use1-8"
+       transform="translate(-103.32199,98.691452)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:block2"
+       id="use1-8-5"
+       transform="translate(-83.381831,113.59489)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:block1"
+       id="use1-82"
+       transform="translate(-73.364567,123.67427)" />
+    <g
+       id="use1-09"
+       transform="rotate(-90,117.52503,25.822724)">
+      <title
+         id="title1">node port</title>
+      <path
+         d="m 33.382993,3.3054725 h 6.814912"
+         fill="none"
+         id="path1"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path2"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g2"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title2">node port</title>
+    </g>
+    <g
+       id="use1-09-0"
+       transform="matrix(0,1,1,0,91.749282,111.47638)">
+      <title
+         id="title1-6">node port</title>
+      <path
+         d="m 33.382993,3.3054725 h 6.814912"
+         fill="none"
+         id="path1-1"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path2-8"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g2-9"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title2-8">node port</title>
+    </g>
+    <g
+       id="use1-09-3"
+       transform="rotate(-90,107.6263,35.946561)">
+      <title
+         id="title1-8">node port</title>
+      <path
+         d="m 33.382993,3.3054725 h 6.814912"
+         fill="none"
+         id="path1-0"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path2-1"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g2-2"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title2-5">node port</title>
+    </g>
+    <g
+       id="use1-09-3-8"
+       transform="rotate(180,49.243075,65.231278)">
+      <title
+         id="title1-8-7">node port</title>
+      <path
+         d="m 33.382993,3.3054725 h 6.814912"
+         fill="none"
+         id="path1-0-7"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path2-1-8"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g2-2-3"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title2-5-8">node port</title>
+    </g>
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node1"
+       id="use1-4"
+       transform="translate(86.497859,126.5963)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-9"
+       transform="translate(12.613252,136.57514)" />
+    <use
+       xlink:href="#circuitikz_1mm_grid.svg:node2"
+       id="use1-9-9"
+       transform="translate(12.636638,123.86345)" />
+    <g
+       id="use1-2-7"
+       transform="translate(-140.86652,158.64335)">
+      <title
+         id="title3">label2</title>
+      <text
+         x="216.79692"
+         y="-56.489708"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3"><tspan
+           x="216.79692"
+           y="-56.489708"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3">b</tspan></text>
+      <text
+         x="198.54568"
+         y="-32.370071"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-0"><tspan
+           x="198.54568"
+           y="-32.370071"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-7">x</tspan></text>
+      <text
+         x="236.77797"
+         y="-56.844028"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-2"><tspan
+           x="236.77797"
+           y="-56.844028"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-0">c</tspan></text>
+      <text
+         x="269.4621"
+         y="-30.14559"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-2-6"><tspan
+           x="269.4621"
+           y="-30.14559"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-0-5">f(x)</tspan></text>
+      <text
+         x="238.33939"
+         y="-7.5164623"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-2-3"><tspan
+           x="238.33939"
+           y="-7.5164623"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-0-9">a</tspan></text>
+      <title
+         id="title4">label2</title>
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 215.79553,-13.696405 v 5.1449392 l -9.93908,-0.093546 V -18.724414"
+         id="path5" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264999"
+       d="m 65.060083,114.87244 -0.0026,25.22415"
+       id="path4"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264999"
+       d="m 105.00444,129.76366 0.002,10.34148"
+       id="path6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264999"
+       d="m 105.05029,114.98937 10.00924,-0.0234"
+       id="path7" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.264999"
+       d="m 115.01276,124.99862 -1e-5,-10.16418"
+       id="path8"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>

@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="77.505882mm"
+   height="50.792953mm"
+   viewBox="0 0 77.505882 50.792953"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="Patent 2.svg"
+   inkscape:export-filename="Patent 2.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="3.0203538"
+     inkscape:cx="61.251102"
+     inkscape:cy="28.473485"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="use1-1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-2.20895"
+       originy="-19.741215"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+    <inkscape:page
+       x="0"
+       y="3.0989227e-24"
+       width="77.505882"
+       height="50.792957"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <symbol
+       id="circuitikz_1mm_grid.svg:block2">
+      <title
+         id="title106">adder</title>
+      <path
+         d="m 193.46287,16.299976 h -5.10004 m 14.89996,0 h 5.10004"
+         fill="none"
+         id="path99"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <path
+         d="m 203.26279,16.299976 c 0,-2.706202 -2.19376,-4.899958 -4.89996,-4.899958 -2.7062,0 -4.89996,2.193756 -4.89996,4.899958 0,2.706202 2.19376,4.899958 4.89996,4.899958 2.7062,0 4.89996,-2.193756 4.89996,-4.899958 z"
+         fill="none"
+         id="path100"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <path
+         d="m 201.30283,16.299976 h -5.88 m 2.94,-2.94 v 5.88"
+         fill="none"
+         id="path101"
+         style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+      <title
+         id="title188">adder</title>
+    </symbol>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-2.20895,-19.741215)">
+    <g
+       id="use1"
+       transform="translate(-190.53733,86.148783)">
+      <title
+         id="title1">label1</title>
+      <text
+         x="220.84665"
+         y="-61.999996"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1"><tspan
+           x="220.84665"
+           y="-61.999996"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1">Priority</tspan></text>
+      <text
+         x="196.57275"
+         y="-58.164005"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1-0"><tspan
+           x="196.57275"
+           y="-58.164005"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1-24">x</tspan></text>
+      <text
+         x="270.41647"
+         y="-47.15834"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1-0-0"><tspan
+           x="270.41647"
+           y="-47.15834"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1-24-9">log(x)</tspan></text>
+      <text
+         x="220.42981"
+         y="-58.912479"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1-4"><tspan
+           x="220.42981"
+           y="-58.912479"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1-5">Encoder</tspan></text>
+      <text
+         x="219.09283"
+         y="-46.43903"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1-9"><tspan
+           x="219.09283"
+           y="-46.43903"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1-2">Decimal</tspan></text>
+      <text
+         x="218.67599"
+         y="-43.351513"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1-4-7"><tspan
+           x="218.67599"
+           y="-43.351513"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1-5-9">Selector</tspan></text>
+      <text
+         x="244.64832"
+         y="-16.423281"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text1-4-7-5"><tspan
+           x="244.64832"
+           y="-16.423281"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1-5-9-0">Offset LUT</tspan></text>
+      <title
+         id="title2">label1</title>
+      <g
+         id="use1-1"
+         transform="translate(37.19696,-77.542935)">
+        <title
+           id="title3">adder</title>
+        <path
+           d="m 193.46287,16.299976 h -5.10004 m 14.89996,0 h 5.10004"
+           fill="none"
+           id="path3"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <path
+           d="m 203.26279,16.299976 c 0,-2.706202 -2.19376,-4.899958 -4.89996,-4.899958 -2.7062,0 -4.89996,2.193756 -4.89996,4.899958 0,2.706202 2.19376,4.899958 4.89996,4.899958 2.7062,0 4.89996,-2.193756 4.89996,-4.899958 z"
+           fill="none"
+           id="path14"
+           style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+        <title
+           id="title15">adder</title>
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.264999"
+           d="m 195.35262,14.409421 2.00385,1.992903 -2.0148,2.003852"
+           id="path15" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.264999"
+           d="m 199.31653,14.387521 2.0367,2.003853 -1.9929,2.003852"
+           id="path16" />
+      </g>
+      <g
+         id="use1-1-1"
+         transform="translate(37.301816,-62.28617)">
+        <title
+           id="title7">adder</title>
+        <path
+           d="m 193.46287,16.299976 -10.06218,-0.04802 m 19.8621,0.04802 h 5.10004"
+           fill="none"
+           id="path7"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="cccc" />
+        <path
+           d="m 203.26279,16.299976 c 0,-2.706202 -2.19376,-4.899958 -4.89996,-4.899958 -2.7062,0 -4.89996,2.193756 -4.89996,4.899958 0,2.706202 2.19376,4.899958 4.89996,4.899958 2.7062,0 4.89996,-2.193756 4.89996,-4.899958 z"
+           fill="none"
+           id="path8"
+           style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+        <path
+           d="m 201.30283,16.299976 h -5.88 m 2.94,-2.94 v 5.88"
+           fill="none"
+           id="path9"
+           style="stroke:#000000;stroke-width:0.529302;stroke-miterlimit:10" />
+        <title
+           id="title9">adder</title>
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.264999"
+           d="m 198.29497,26.158993 -0.016,-4.754052"
+           id="path10" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:0.264999"
+           d="m 185.28135,16.250712 0.032,15.078514 2.81721,-0.03201"
+           id="path11" />
+      </g>
+      <use
+         xlink:href="#circuitikz_1mm_grid.svg:block2"
+         id="use1-3"
+         transform="translate(56.953572,-62.285465)" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect2"
+         width="20.147102"
+         height="9.9150915"
+         x="205.50052"
+         y="-66.182777" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect3"
+         width="15.099009"
+         height="10.050915"
+         x="205.56842"
+         y="-51.106407" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 192.74628,-56.119813 c 0.86438,0 7.74735,-0.06403 7.74735,-0.06403 l 0.064,-5.058185 4.73804,0.03201"
+         id="path4" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 200.52564,-56.375922 0.0111,10.234714"
+         id="path5"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 205.57975,-46.171496 c -0.0566,0.0057 -5.18392,-0.0283 -5.18392,-0.0283"
+         id="path6"
+         sodipodi:nodetypes="cc" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect6"
+         width="20.192377"
+         height="20.373476"
+         x="225.53444"
+         y="-36.120583" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect7"
+         width="16.839279"
+         height="3.0413132"
+         x="227.05119"
+         y="-34.881386" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect7-4"
+         width="16.839279"
+         height="3.0413132"
+         x="227.04599"
+         y="-31.916912" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect7-8"
+         width="16.839279"
+         height="3.0413132"
+         x="227.05211"
+         y="-28.942469" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect7-4-7"
+         width="16.839279"
+         height="3.0413132"
+         x="227.04691"
+         y="-25.977997" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         id="rect7-7"
+         width="16.839279"
+         height="3.0413132"
+         x="227.03703"
+         y="-22.956848" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 245.49195,-61.242209 10.0594,0.08489 0.0453,10.277286"
+         id="path12"
+         sodipodi:nodetypes="ccc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264999"
+         d="m 213.6193,-56.151825 0.016,4.994156"
+         id="path13" />
+    </g>
+  </g>
+</svg>

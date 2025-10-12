@@ -1,0 +1,76 @@
+$date
+	Sun Oct 12 12:40:49 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module LOD_tb $end
+$var wire 4 ! LZD [3:0] $end
+$var reg 10 " mantissa [9:0] $end
+$scope module LOD1 $end
+$var wire 1 # isAllZero $end
+$var wire 1 $ isAllZero8bit $end
+$var wire 10 % mantissa [9:0] $end
+$var wire 4 & position [3:0] $end
+$var wire 2 ' isAllZero4bit [1:0] $end
+$var wire 5 ( isAllZero2bit [4:0] $end
+$var wire 4 ) LZD96 [3:0] $end
+$var wire 4 * LZD92 [3:0] $end
+$var wire 4 + LZD52 [3:0] $end
+$var wire 5 , LZD2bit [4:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx ,
+b1xx +
+b0xxx *
+b0xx )
+bx (
+bx '
+bx &
+bx %
+x$
+x#
+bx "
+bx !
+$end
+#10
+0#
+b1000 !
+b1000 &
+0$
+b11 *
+b100 +
+b0 '
+b11 )
+b10010 (
+b11010 ,
+b1100010 "
+b1100010 %
+#20
+b10 *
+b10 )
+b10010 ,
+b11100010 "
+b11100010 %
+#30
+b1 *
+b1 )
+b10 (
+b11010 ,
+b101100010 "
+b101100010 %
+#40
+b0 *
+b0 )
+b1010 ,
+b1001100010 "
+b1001100010 %
