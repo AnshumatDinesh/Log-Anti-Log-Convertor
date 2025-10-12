@@ -17,7 +17,7 @@ module LeadingOneDetector (
     assign isAllZero8bit=(isAllZero4bit[1] & isAllZero4bit[0]);//b9 b8 b7 b6 b5 b4 b3 b2
 
     wire isAllZero;
-    assign isAllZero= (isAllZero8bit  &  isAllZero2bit[4]);
+    assign isAllZero= (isAllZero8bit  &  isAllZero2bit[0]);
 
     wire[4:0] LZD2bit;// 2 bit LZD
     assign LZD2bit[0]=~mantissa[1];// b1 b0
