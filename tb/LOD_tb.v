@@ -14,7 +14,7 @@ module LOD_tb ();
         #10
         mantissa=10'b0011100010;
         #10
-        mantissa=10'b0101100010;
+        mantissa=10'b0000000010;
         #10
         mantissa=10'b1001100010;
         #10
