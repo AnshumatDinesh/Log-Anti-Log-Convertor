@@ -17,9 +17,9 @@ module IFS_tb ();
         $dumpfile("Wave/IFS_tb.vcd");
         $dumpvars(0,IFS_tb);
         // $monitor("Time=%t fin=%h int= ",$time,);
-        $readmemh("tb/fin_2x.hex",input_mem);
-        file_int = $fopen("tb/int_2x.hex", "w");
-        file_frac = $fopen("tb/frac_2x.hex", "w");
+        $readmemh("Hex/Inputs/fin_2x.hex",input_mem);
+        file_int = $fopen("Hex/Outputs/int_2x.hex", "w");
+        file_frac = $fopen("Hex/Outputs/frac_2x.hex", "w");
         for (i = 0; i<10000 ;i=i+1 ) begin
             #10
             fin=input_mem[i];
