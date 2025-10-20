@@ -1,0 +1,32 @@
+
+`include "rtl/Multiplier.v"
+
+module Multiplier_tb ();
+    reg [15:0] a;
+    reg [15:0] b;
+    reg mode;
+    wire [15:0] Result;
+    Multiplier dut(.a(a),.b(b),.mode(mode),.Result(Result));
+    reg [15:0] input_mem[0:9999];
+    reg [15:0] output_mem[0:9999];
+    integer i;
+    integer file_out;
+
+    initial begin
+        $dumpfile("Wave/Multiplier_tb.vcd");
+        $dumpvars(0,Multiplier_tb);
+        // $monitor("Time=%t fin=%h int= ",$time,);
+        $readmemh("tb/fin_2x.hex",input_mem);
+        file_out = $fopen("tb/square.hex", "w");
+        mode=0;
+        for (i = 0; i<10000 ;i=i+1 ) begin
+            #10
+            a=input_mem[i];
+            b=input_mem[i];
+            #10
+            output_mem[i]= Result;
+            #10
+            $fdisplay(file_out, "%04h", output_mem[i]);
+        end
+    end
+endmodule
