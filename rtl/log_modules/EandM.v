@@ -1,3 +1,6 @@
+//erawbin is input to binto754 block
+//Mfp is input to addr_decoder and approximation ckt block. 
+//if input is negaative NOTDEFINED
 module EandM(
 input wire[15:0] fp,
 output [5:0] erawbin,
