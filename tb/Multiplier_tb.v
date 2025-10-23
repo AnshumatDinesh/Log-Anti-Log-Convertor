@@ -16,9 +16,10 @@ module Multiplier_tb ();
         $dumpfile("Wave/Multiplier_tb.vcd");
         $dumpvars(0,Multiplier_tb);
         // $monitor("Time=%t fin=%h int= ",$time,);
-        $readmemh("tb/fin_2x.hex",input_mem);
-        file_out = $fopen("tb/square.hex", "w");
+        $readmemh("Hex/Inputs/fin_2x.hex",input_mem);
+        file_out = $fopen("Hex/Ouputs/square.hex", "w");
         mode=0;
+        $display("%h\n",input_mem[5611]);
         for (i = 0; i<10000 ;i=i+1 ) begin
             #10
             a=input_mem[i];
@@ -26,6 +27,9 @@ module Multiplier_tb ();
             #10
             output_mem[i]= Result;
             #10
+            if (i==5610) begin
+                $display("%h,%h,%h\n",a,b,Result);
+            end
             $fdisplay(file_out, "%04h", output_mem[i]);
         end
     end
