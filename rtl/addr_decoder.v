@@ -1,3 +1,7 @@
+//Mfp from the EandM block. 
+//frac from the Integerfrac splitter block.
+//isLogelse2x is the select line for picking log or antilog.
+
 module decoder_addr (
     input  wire [15:0] mfp,
     input  wire [15:0] frac,
