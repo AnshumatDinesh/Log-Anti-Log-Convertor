@@ -13,21 +13,21 @@ module IntegratedCircuit_tb ();
     initial begin
         $dumpfile("Wave/IntegratedCircuit_tb.vcd");
         $dumpvars(0,IntegratedCircuit_tb);
-        // $monitor("Time=%t fin=%h int= ",$time,);
+        $monitor("Time=%t fin=%h int= ",$time,);
         
-        // $readmemh("Hex/Inputs/fin_log.hex",input_mem);
-        // file_out = $fopen("Hex/Ouputs/log.hex", "w");
-        // $display("Testing log Circuit");
-        // Sel=1;
-        // for (i = 0; i<10000 ;i=i+1 ) begin
-        //     #10
-        //     x_in=input_mem[i];
-        //     #10
-        //     output_mem[i]= g_x;
-        //     #10
-        //     $display("%d/10000 done",i+1);
-        //     $fdisplay(file_out, "%04h", output_mem[i]);
-        // end
+        $readmemh("Hex/Inputs/fin_log.hex",input_mem);
+        file_out = $fopen("Hex/Ouputs/log.hex", "w");
+        $display("Testing log Circuit");
+        Sel=1;
+        for (i = 0; i<10000 ;i=i+1 ) begin
+            #10
+            x_in=input_mem[i];
+            #10
+            output_mem[i]= g_x;
+            #10
+            $display("%d/10000 done",i+1);
+            $fdisplay(file_out, "%04h", output_mem[i]);
+        end
         $display("Normal Log testing done");
         $readmemh("Hex/Inputs/fin_log_sub0.hex",input_mem);
         file_out = $fopen("Hex/Ouputs/logsub0.hex", "w");
@@ -43,19 +43,19 @@ module IntegratedCircuit_tb ();
             $fdisplay(file_out, "%04h", output_mem[i]);
         end
         $display("Sub 0 Log testing done");
-        // $display("Testing anti-log Circuit");
-        // $readmemh("Hex/Inputs/fin_2x.hex",input_mem);
-        // file_out = $fopen("Hex/Ouputs/antilog.hex", "w");
-        // Sel=0;
-        // for (i = 0; i<10000 ;i=i+1 ) begin
-        //     #10
-        //     x_in=input_mem[i];
-        //     #10
-        //     output_mem[i]= g_x;
-        //     #10
-        //     $display("%d/10000 done",i+1);
-        //     $fdisplay(file_out, "%04h", output_mem[i]);
-        // end
+        $display("Testing anti-log Circuit");
+        $readmemh("Hex/Inputs/fin_2x.hex",input_mem);
+        file_out = $fopen("Hex/Ouputs/antilog.hex", "w");
+        Sel=0;
+        for (i = 0; i<10000 ;i=i+1 ) begin
+            #10
+            x_in=input_mem[i];
+            #10
+            output_mem[i]= g_x;
+            #10
+            $display("%d/10000 done",i+1);
+            $fdisplay(file_out, "%04h", output_mem[i]);
+        end
         $display("Anti-Log testing done");
         $display("Integrated Circuit testing done");
     end
