@@ -1,6 +1,17 @@
+`include "rtl/EandM.v"
+`include "rtl/IntegerFractionalSplitter.v"
+`include "rtl/ExponentInt.v"
+`include "rtl/binto754.v"
+`include "rtl/Approximation.v"
+`include "rtl/addr_decoder.v"
+`include "rtl/fetch.v"
+`include "rtl/logxLUT.v"
+`include "rtl/antilogLUT.v"
+`include "rtl/Adder.v"
+`include "rtl/Multiplier.v"
 module IntegratedCircuit (
     output wire[15:0] g_x,
-    input wire [15:0] x,
+    input wire [15:0] x_in,
     input wire Sel
 );
     wire [15:0] frac;
@@ -10,6 +21,7 @@ module IntegratedCircuit (
     wire [15:0] m;
 
     wire[15:0] fin;
+    wire [5:0] addr;
     wire [15:0] a,b,c;
     wire[15:0] fout;
     wire[15:0] fout_exp_neg;
@@ -24,11 +36,11 @@ module IntegratedCircuit (
 IntegerFractionalSplitter IFS1(
     .int(int),
     .frac(frac),
-    .fin(x)
+    .fin(x_in)
 );
 
 EandM EM1(
-    .fp(x),
+    .fp(x_in),
     .erawbin(E),
     .Mfp(m),
     .NOTDEFINED()
@@ -38,7 +50,7 @@ EandM EM1(
 
 assign fin= Sel? m:frac;
 
-assign fout_final= Sel? fout: (x[15]? fout_exp_neg:fout);
+assign fout_final= Sel? fout: (x_in[15]? fout_exp_neg:fout);
 
 Approximation Apprx1(
     .fout(fout),
@@ -51,13 +63,20 @@ Multiplier Div1(
   .mode(1),  
   .Result(fout_exp_neg)
 );
-
+fetch Fth1(
+    .mfp(m),
+    .frac(frac),
+    .isLogelse2x(Sel),
+    .a(a),
+    .b(b),
+    .c(c)
+);
 //-------------Direct Path------------------------------
 assign e= Sel? E:int;
-assign i= Sel? e-5'd15:e+5'd15;
+assign i= Sel? e:x_in[15]? 5'd15-e : 5'd15+e;
 
 binto754 bnf1(
-    .I(i),
+    .I({i[4],i}),
     .erawfp(loge)
 );
 
@@ -78,7 +97,7 @@ Adder Add1(
 
 Multiplier Mul1(
   .a(exp_int),      
-  .b(fout),
+  .b(fout_final),
   .mode(0),  
   .Result(exp_f)
 );

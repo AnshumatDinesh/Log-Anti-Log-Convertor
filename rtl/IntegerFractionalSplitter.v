@@ -1,4 +1,5 @@
-
+`include "rtl/BarrelShifter.v"
+`include "rtl/LeadingOneDetector.v"
 module IntegerFractionalSplitter (
     output reg [4:0] int,
     output wire [15:0] frac,

@@ -16,7 +16,7 @@ module logxLUT (
             6'd5:  entry = 48'hb8f54159c01c;
             6'd6:  entry = 48'hb8d04145c011;
             6'd7:  entry = 48'hb8ac4131c006;
-            6'd8:  entry = 48'hb88b411fcff7;
+            6'd8:  entry = 48'hb88b411fbff7;
             6'd9:  entry = 48'hb86b410cbfe3;
             6'd10: entry = 48'hb84d40fbbfcf;
             6'd11: entry = 48'hb82f40eabfba;

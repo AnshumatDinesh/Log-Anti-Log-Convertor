@@ -1,3 +1,4 @@
+`include "rtl/LeadingIndex.v"
 module binto754(
 input [5:0]I,
 output  [15:0]erawfp

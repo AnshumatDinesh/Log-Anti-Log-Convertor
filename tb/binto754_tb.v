@@ -1,4 +1,5 @@
 `timescale 1ns/1ps
+`include "rtl/binto754.v"
 module bintofptest;
     reg  [5:0] I;           // must be reg to drive values
     wire [15:0] erawfp;
