@@ -22,7 +22,7 @@ module IntegratedCircuit (
     wire [5:0] BNF1_i;
     wire [4:0] EI1_i;
 
-    wire[15:0] Div1_b
+    wire[15:0] Div1_b;
     // Data wires
     wire [15:0] frac;
     wire [4:0] int;
@@ -43,7 +43,7 @@ module IntegratedCircuit (
 
     wire [15:0] log_f,exp_f;
 //-------------Preprocessing------------------------------
-InputLatch #(N=16) IL_IFS1 (
+InputLatch #(.N(16)) IL_IFS1 (
     .Q(IFS1_fin),
     .En(~Sel),
     .D(x_in)
@@ -54,7 +54,7 @@ IntegerFractionalSplitter IFS1(
     .fin(IFS1_fin)
 );
 
-InputLatch #(N=16) IL_EM1 (
+InputLatch #(.N(16)) IL_EM1 (
     .Q(EM1_fin),
     .En(Sel),
     .D(x_in)
@@ -77,7 +77,7 @@ Approximation Apprx1(
     .fin(fin),
     .a(a),.b(b),.c(c)
 );
-InputLatch #(N=16) IL_DIV1 (
+InputLatch #(.N(16)) IL_DIV1 (
     .Q(Div1_b),
     .En(~Sel),
     .D(fout)
@@ -100,7 +100,7 @@ fetch Fth1(
 assign e= Sel? E:int;
 assign i= Sel? e:x_in[15]? 5'd15-e : 5'd15+e;
 
-InputLatch #(N=6) IL_BNF1 (
+InputLatch #(.N(6)) IL_BNF1 (
     .Q(BNF1_i),
     .En(Sel),
     .D({i[4],i})
@@ -110,7 +110,7 @@ binto754 bnf1(
     .erawfp(loge)
 );
 
-InputLatch #(N=5) IL_BNF1 (
+InputLatch #(.N(5)) IL_BNF2 (
     .Q(EI1_i),
     .En(~Sel),
     .D(i)
