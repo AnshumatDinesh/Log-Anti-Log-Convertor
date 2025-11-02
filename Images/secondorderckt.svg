@@ -3,10 +3,11 @@
 
 <svg
    width="72.572433mm"
-   height="52.826046mm"
-   viewBox="0 0 72.572433 52.826046"
+   height="52.933876mm"
+   viewBox="0 0 72.572433 52.933876"
    version="1.1"
    id="svg1"
+   sodipodi:docname="secondorderckt.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -41,8 +42,8 @@
        x="0"
        y="0"
        width="72.572433"
-       height="52.826046"
-       id="page2"
+       height="52.933876"
+       id="page1"
        margin="0"
        bleed="0" />
   </sodipodi:namedview>
@@ -192,7 +193,7 @@
     </g>
     <g
        id="use1-09-0"
-       transform="matrix(0,1,1,0,91.749282,111.47638)">
+       transform="matrix(0,1,1,0,71.79995,111.58421)">
       <title
          id="title1-6">node port</title>
       <path
@@ -314,21 +315,22 @@
            style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
            id="tspan3-0-5">f(x)</tspan></text>
       <text
-         x="238.33939"
-         y="-7.5164623"
+         x="214.07669"
+         y="-6.7616229"
          style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
          xml:space="preserve"
          id="text3-2-3"><tspan
-           x="238.33939"
-           y="-7.5164623"
+           x="214.07669"
+           y="-6.7616229"
            style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
            id="tspan3-0-9">a</tspan></text>
       <title
          id="title4">label2</title>
       <path
          style="fill:none;stroke:#000000;stroke-width:0.264999"
-         d="m 215.79553,-13.696405 v 5.1449392 l -9.93908,-0.093546 V -18.724414"
-         id="path5" />
+         d="m 235.96053,-13.696405 v 5.1449392 l -29.99625,0.014288 V -18.61658"
+         id="path5"
+         sodipodi:nodetypes="cccc" />
     </g>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264999"

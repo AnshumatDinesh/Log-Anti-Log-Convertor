@@ -1,0 +1,905 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="285.15979mm"
+   height="63.076557mm"
+   viewBox="0 0 285.15979 63.076557"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="Pipelined.svg"
+   inkscape:export-filename="Pipelined.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="164.75588"
+     inkscape:cy="160.15969"
+     inkscape:window-width="1366"
+     inkscape:window-height="697"
+     inkscape:window-x="363"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="use1-2-7">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-5.5244937"
+       originy="-58.925442"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="285.15979"
+       height="63.076557"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-5.5244938,-58.925443)">
+    <rect
+       style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1"
+       width="30.097988"
+       height="24.998741"
+       x="19.899498"
+       y="79.846733" />
+    <g
+       id="use1"
+       transform="translate(-377.95465,49.788762)">
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="413.03571"
+         y="39.839016"
+         id="text3"><title
+           id="title2">text: centered text</title><tspan
+           sodipodi:role="line"
+           id="tspan2"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="413.03571"
+           y="39.839016">Pre-processing </tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="413.03571"
+           y="42.66124"
+           id="tspan3">and </tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="413.03571"
+           y="45.483463"
+           id="tspan4">Direct Calculation</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1-7"
+         width="25.175327"
+         height="9.7743874"
+         x="402.78482"
+         y="60.350414" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="414.05286"
+         y="66.393837"
+         id="text3-4"><title
+           id="title2-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="414.05286"
+           y="66.393837"
+           id="tspan4-1">LUT Fetch</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1-7-9"
+         width="25.175327"
+         height="9.7743874"
+         x="453.23929"
+         y="40.218071" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="465.4747"
+         y="45.645885"
+         id="text3-4-8"><title
+           id="title2-9-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="465.4747"
+           y="45.645885"
+           id="tspan4-1-7">Aprx 1</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1-7-9-8"
+         width="25.175327"
+         height="9.7743874"
+         x="498.04507"
+         y="40.325577" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="510.28049"
+         y="45.753391"
+         id="text3-4-8-2"><title
+           id="title2-9-9-1">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="510.28049"
+           y="45.753391"
+           id="tspan4-1-7-1">Aprx 2</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="442.86679"
+         y="16.197039"
+         id="text3-4-6"><title
+           id="title2-9-8">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="442.86679"
+           y="16.197039"
+           id="tspan4-1-3">Direct</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="442.95575"
+         y="30.471661"
+         id="text3-4-6-9"><title
+           id="title2-9-8-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="442.95575"
+           y="30.471661"
+           id="tspan4-1-3-2">Cntrl</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="442.95575"
+           y="33.293884"
+           id="tspan98">Sinal</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="442.90314"
+         y="46.092731"
+         id="text3-4-6-9-3"><title
+           id="title2-9-8-9-3">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="442.90314"
+           y="46.092731"
+           id="tspan98-4">Fin</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="443.0871"
+         y="58.220032"
+         id="text3-4-6-9-3-8"><title
+           id="title2-9-8-9-3-8">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="443.0871"
+           y="58.220032"
+           id="tspan98-4-0">a</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="443.0871"
+           y="61.042255"
+           id="tspan102" /><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="443.0871"
+           y="63.864479"
+           id="tspan99">b</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="443.0871"
+           y="66.686707"
+           id="tspan103" /><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="443.0871"
+           y="69.508926"
+           id="tspan100">c</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="443.0871"
+           y="72.331154"
+           id="tspan101" /></text>
+      <title
+         id="title3">text: centered text</title>
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 417.87802,55.056714 0.007,5.442832"
+         id="path92"
+         sodipodi:nodetypes="cc" />
+      <rect
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect92"
+         width="9.8253775"
+         height="14.675879"
+         x="438.15063"
+         y="55.305458" />
+      <rect
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect93"
+         width="10.198492"
+         height="10.198492"
+         x="437.77753"
+         y="40.256458" />
+      <rect
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect94"
+         width="9.949749"
+         height="9.949749"
+         x="437.77753"
+         y="25.331837" />
+      <rect
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect95"
+         width="9.8253775"
+         height="9.8253775"
+         x="438.02625"
+         y="10.282845" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="487.806"
+         y="16.267963"
+         id="text3-4-6-2"><title
+           id="title2-9-8-8">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="487.806"
+           y="16.267963"
+           id="tspan4-1-3-9">Direct</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="487.89496"
+         y="30.542583"
+         id="text3-4-6-9-0"><title
+           id="title2-9-8-9-7">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="487.89496"
+           y="30.542583"
+           id="tspan4-1-3-2-8">Cntrl</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="487.89496"
+           y="33.364807"
+           id="tspan98-1">Sinal</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="487.84235"
+         y="46.163651"
+         id="text3-4-6-9-3-5"><title
+           id="title2-9-8-9-3-86">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="487.84235"
+           y="46.163651"
+           id="tspan98-4-1">Res</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="488.02631"
+         y="68.365074"
+         id="text3-4-6-9-3-8-2"><title
+           id="title2-9-8-9-3-8-4">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="488.02631"
+           y="68.365074"
+           id="tspan100-2">c</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="488.02631"
+           y="71.187302"
+           id="tspan101-6" /></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect92-5"
+         width="9.6721001"
+         height="4.9089184"
+         x="483.05655"
+         y="65.143341" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect93-3"
+         width="10.198492"
+         height="10.198492"
+         x="482.71674"
+         y="40.327377" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect94-9"
+         width="9.949749"
+         height="9.949749"
+         x="482.71674"
+         y="25.40276" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect95-2"
+         width="9.8253775"
+         height="9.8253775"
+         x="482.96545"
+         y="10.353767" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="533.02405"
+         y="15.818326"
+         id="text3-4-6-2-2"><title
+           id="title2-9-8-8-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="533.02405"
+           y="15.818326"
+           id="tspan4-1-3-9-5">Direct</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="533.11304"
+         y="30.092945"
+         id="text3-4-6-9-0-2"><title
+           id="title2-9-8-9-7-0">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="533.11304"
+           y="30.092945"
+           id="tspan4-1-3-2-8-0">Cntrl</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="533.11304"
+           y="32.915169"
+           id="tspan98-1-3">Sinal</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="533.06042"
+         y="45.714008"
+         id="text3-4-6-9-3-5-9"><title
+           id="title2-9-8-9-3-86-1">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="533.06042"
+           y="45.714008"
+           id="tspan98-4-1-8">Res</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect93-3-1"
+         width="10.198492"
+         height="10.198492"
+         x="527.93481"
+         y="39.877735" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect94-9-9"
+         width="9.949749"
+         height="9.949749"
+         x="527.93481"
+         y="24.953121" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect95-2-5"
+         width="9.8253775"
+         height="9.8253775"
+         x="528.18353"
+         y="9.90413" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 427.95092,32.087274 h 4.0894 v -17.0172 l 6.02418,-0.04397"
+         id="path95" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 437.93258,31.207831 h -5.05679 l 0.044,6.06815 -4.88093,-0.04397"
+         id="path96" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 427.819,45.103012 h 10.02564"
+         id="path97" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 427.99489,65.066343 10.11358,0.08794"
+         id="path98" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 447.94491,45.215791 h 5.33245"
+         id="path103" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 448.04617,57.45917 10.02563,0.08794 v -7.519228"
+         id="path104" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 447.95822,63.131569 h 15.08243 V 49.983916"
+         id="path105" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 447.95822,69.177732 35.19947,0.08847"
+         id="path106" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 478.34294,45.190957 4.52912,0.04397"
+         id="path107" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 447.69439,30.196475 35.04575,-0.02199"
+         id="path108" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 447.86718,15.211081 35.1368,-0.03108"
+         id="path109" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 492.83174,45.190957 h 5.23268"
+         id="path110" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 492.67784,67.177004 15.30229,-0.04397 V 50.115832"
+         id="path111" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 523.22098,45.169153 4.94378,0.03109"
+         id="path112" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 492.65585,30.196475 35.33158,0.02199"
+         id="path113" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 492.76578,15.180003 35.41952,0.02199"
+         id="path114" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1-7-9-8-2"
+         width="25.175327"
+         height="9.7743874"
+         x="543.37335"
+         y="40.205616" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="555.60876"
+         y="45.633434"
+         id="text3-4-8-2-5"><title
+           id="title2-9-9-1-8">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="555.60876"
+           y="45.633434"
+           id="tspan4-1-7-1-6">Aprx 3</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="578.35236"
+         y="15.698364"
+         id="text3-4-6-2-2-7"><title
+           id="title2-9-8-8-9-7">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="578.35236"
+           y="15.698364"
+           id="tspan4-1-3-9-5-2">Direct</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="578.44135"
+         y="29.972984"
+         id="text3-4-6-9-0-2-2"><title
+           id="title2-9-8-9-7-0-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="578.44135"
+           y="29.972984"
+           id="tspan4-1-3-2-8-0-4">Cntrl</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="578.44135"
+           y="32.795208"
+           id="tspan98-1-3-1">Sinal</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="578.38873"
+         y="45.594051"
+         id="text3-4-6-9-3-5-9-9"><title
+           id="title2-9-8-9-3-86-1-6">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="578.38873"
+           y="45.594051"
+           id="tspan98-4-1-8-9">fout</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect93-3-1-8"
+         width="10.198492"
+         height="10.198492"
+         x="573.26312"
+         y="39.757774" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect94-9-9-2"
+         width="9.949749"
+         height="9.949749"
+         x="573.26312"
+         y="24.83316" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect95-2-5-5"
+         width="9.8253775"
+         height="9.8253775"
+         x="573.51184"
+         y="9.7841682" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 538.16001,45.070997 h 5.23268"
+         id="path110-5" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 568.54925,45.049193 4.94378,0.03109"
+         id="path112-4" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 537.98412,30.076515 35.33158,0.02199"
+         id="path113-9" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 538.09405,15.060043 35.41952,0.02199"
+         id="path114-1" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1-7-9-8-2-8"
+         width="25.175327"
+         height="9.7743874"
+         x="588.78101"
+         y="40.300316" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="601.01642"
+         y="45.728134"
+         id="text3-4-8-2-5-3"><title
+           id="title2-9-9-1-8-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="601.01642"
+           y="45.728134"
+           id="tspan4-1-7-1-6-3">Post 1</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="623.76001"
+         y="15.793068"
+         id="text3-4-6-2-2-7-9"><title
+           id="title2-9-8-8-9-7-6">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="623.76001"
+           y="15.793068"
+           id="tspan4-1-3-9-5-2-7">Direct</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="623.849"
+         y="30.067688"
+         id="text3-4-6-9-0-2-2-9"><title
+           id="title2-9-8-9-7-0-9-9">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="623.849"
+           y="30.067688"
+           id="tspan4-1-3-2-8-0-4-7">Cntrl</tspan><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="623.849"
+           y="32.889912"
+           id="tspan98-1-3-1-6">Sinal</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="623.79639"
+         y="45.688751"
+         id="text3-4-6-9-3-5-9-9-9"><title
+           id="title2-9-8-9-3-86-1-6-3">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="623.79639"
+           y="45.688751"
+           id="tspan98-4-1-8-9-5">fout</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect93-3-1-8-7"
+         width="10.198492"
+         height="10.198492"
+         x="618.67078"
+         y="39.852478" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect94-9-9-2-6"
+         width="9.949749"
+         height="9.949749"
+         x="618.67078"
+         y="24.927864" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect95-2-5-5-6"
+         width="9.8253775"
+         height="9.8253775"
+         x="618.91949"
+         y="9.8788719" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 583.56762,45.1657 h 5.23268"
+         id="path110-5-5" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 613.95686,45.143896 4.94378,0.03109"
+         id="path112-4-8" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 583.39173,30.171218 35.33158,0.02199"
+         id="path113-9-2" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 583.50166,15.154746 35.41952,0.02199"
+         id="path114-1-5" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 597.991,30.196475 -0.044,10.069607"
+         id="path115" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect1-7-9-8-2-8-6"
+         width="25.175327"
+         height="9.7743874"
+         x="634.19781"
+         y="40.107998" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Roman';-inkscape-font-specification:'Latin Modern Roman, ';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         x="646.43323"
+         y="45.535816"
+         id="text3-4-8-2-5-3-1"><title
+           id="title2-9-9-1-8-9-6">text: centered text</title><tspan
+           sodipodi:role="line"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52778px;line-height:0.8;font-family:'Latin Modern Sans';-inkscape-font-specification:'Latin Modern Sans';text-align:center;text-anchor:middle;stroke-width:0.264583"
+           x="646.43323"
+           y="45.535816"
+           id="tspan4-1-7-1-6-3-3">Post 2</tspan></text>
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 628.9844,44.97338 h 5.23268"
+         id="path110-5-5-2" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 628.80851,29.978898 14.75181,-1.58e-4"
+         id="path113-9-2-4"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 628.91844,14.962426 19.18005,0.0064"
+         id="path114-1-5-6"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 643.40778,30.004155 -0.044,10.069607"
+         id="path115-2" />
+      <path
+         style="opacity:1;fill:none;stroke:#000000;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         d="m 647.94329,14.916171 0.022,25.239982"
+         id="path116" />
+    </g>
+    <g
+       id="use1-09-3-8-8"
+       transform="rotate(180,26.625801,51.603225)">
+      <title
+         id="title1-8-7-9">node port</title>
+      <path
+         d="m 33.382993,3.3054725 h 6.814912"
+         fill="none"
+         id="path1-0-7-8"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path2-1-8-4"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g2-2-3-1"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title2-5-8-43">node port</title>
+    </g>
+    <g
+       id="use1-09-3-8-1"
+       transform="rotate(180,26.636632,46.665425)">
+      <title
+         id="title1-8-7-2">node port</title>
+      <path
+         d="m 33.382993,3.3054725 h 6.814912"
+         fill="none"
+         id="path1-0-7-0"
+         style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+         sodipodi:nodetypes="cc" />
+      <path
+         d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+         id="path2-1-8-1"
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+      <g
+         id="g2-2-3-6"
+         transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+         style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+      <title
+         id="title2-5-8-4">node port</title>
+    </g>
+    <g
+       id="use1-2-7"
+       transform="translate(-113.3816,131.16924)">
+      <title
+         id="title3-2">label2</title>
+      <text
+         x="126.31443"
+         y="-42.600849"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-0-0"><tspan
+           x="126.31443"
+           y="-42.600849"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-7-8">x_in</tspan></text>
+      <g
+         id="use1-09-3-8-1-0"
+         transform="matrix(1,0,0,-1,361.3187,-32.952684)">
+        <title
+           id="title1-8-7-2-3">node port</title>
+        <path
+           d="m 33.382993,3.3054725 h 6.814912"
+           fill="none"
+           id="path1-0-7-0-6"
+           style="stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10"
+           sodipodi:nodetypes="cc" />
+        <path
+           d="m 40.922704,3.299976 c 0,-0.3092284 -0.250676,-0.5599036 -0.559904,-0.5599036 -0.309228,0 -0.559904,0.2506752 -0.559904,0.5599036 0,0.3092284 0.250676,0.5599036 0.559904,0.5599036 0.309228,0 0.559904,-0.2506752 0.559904,-0.5599036 z"
+           id="path2-1-8-1-4"
+           style="fill:#ffffff;stroke:#000000;stroke-width:0.264649;stroke-miterlimit:10" />
+        <g
+           id="g2-2-3-6-9"
+           transform="matrix(0.35277777,0,0,0.35277777,62.11588,24.493153)"
+           style="stroke:none;stroke-width:0.753;stroke-miterlimit:10" />
+        <title
+           id="title2-5-8-4-2">node port</title>
+      </g>
+      <text
+         x="404.12231"
+         y="-37.963886"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-0-0-9"><tspan
+           x="404.12231"
+           y="-37.963886"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-7-8-3">x_in</tspan></text>
+      <text
+         x="126.57902"
+         y="-32.282101"
+         style="font-size:3.52778px;line-height:1.25;font-family:'Latin Modern Roman';text-decoration-color:#000000;fill:#000000;stroke-width:0.264583;-inkscape-stroke:none;stop-color:#000000"
+         xml:space="preserve"
+         id="text3-0-3"><tspan
+           x="126.57902"
+           y="-32.282101"
+           style="font-size:3.52778px;font-family:'Latin Modern Roman Slanted';text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan3-7-83">Sel</tspan></text>
+      <title
+         id="title4">label2</title>
+      <rect
+         style="opacity:0.314696;fill:#35005f;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect116"
+         width="39.88203"
+         height="62.990501"
+         x="133.37456"
+         y="-72.176956" />
+      <rect
+         style="opacity:0.314696;fill:#009850;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect117"
+         width="34.701473"
+         height="63.009224"
+         x="183.20737"
+         y="-72.180084" />
+      <rect
+         style="opacity:0.314696;fill:#0eb304;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect118"
+         width="34.7593"
+         height="63.008041"
+         x="228.35196"
+         y="-72.179451" />
+      <rect
+         style="opacity:0.314696;fill:#00e77c;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect119"
+         width="34.775055"
+         height="63.016762"
+         x="273.74905"
+         y="-72.187469" />
+      <rect
+         style="opacity:0.314696;fill:#f2da50;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect120"
+         width="34.967648"
+         height="63.065044"
+         x="318.89606"
+         y="-72.243797" />
+      <rect
+         style="opacity:0.314696;fill:#da9a3c;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect121"
+         width="31.325165"
+         height="62.999607"
+         x="364.54053"
+         y="-72.168594" />
+      <rect
+         style="opacity:0.314696;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect122"
+         width="9.9511757"
+         height="63.007957"
+         x="173.25664"
+         y="-72.178894" />
+      <rect
+         style="opacity:0.314696;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect122-5"
+         width="10.451551"
+         height="63.009163"
+         x="217.90024"
+         y="-72.179146" />
+      <rect
+         style="opacity:0.314696;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect122-4"
+         width="10.644257"
+         height="63.011639"
+         x="263.10849"
+         y="-72.180817" />
+      <rect
+         style="opacity:0.314696;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect122-2"
+         width="10.374317"
+         height="63.016289"
+         x="308.52371"
+         y="-72.187904" />
+      <rect
+         style="opacity:0.314696;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.3;stroke-dasharray:none;stroke-opacity:1"
+         id="rect122-44"
+         width="10.678782"
+         height="63.003803"
+         x="353.86127"
+         y="-72.171043" />
+    </g>
+  </g>
+</svg>
